@@ -15,7 +15,7 @@ class Usuario extends Model
      * @var list<string>
      */
     protected $fillable = [
-        'id',
+        
         'nome',
         'email',
         'senha',

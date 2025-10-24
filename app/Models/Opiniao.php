@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 class Opiniao extends Model
 {
     protected $fillable = [
-        'id',
+        
         'comentario',
     ];
 }
